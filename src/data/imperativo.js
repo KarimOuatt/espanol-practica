@@ -1,0 +1,126 @@
+// Notion : Impératif (imperativo) — affirmatif/négatif + place des pronoms
+export default {
+  id: 'imperativo',
+  titre: 'Impératif',
+  emoji: '📣',
+  niveau: 'intermédiaire',
+  fiche: {
+    regle:
+      "L'impératif sert à donner un ordre, un conseil ou une instruction. " +
+      'Les formes négatives empruntent toutes au subjonctif présent.',
+    formation: [
+      'Affirmatif tú = 3e personne du présent : hablar→habla, comer→come, vivir→vive.',
+      'usted = subjonctif (hable, coma, viva) · nosotros = subjonctif (hablemos…) · ustedes = subjonctif (hablen…).',
+      'Affirmatif vosotros = infinitif sans -r, + -d : hablar→hablad, comer→comed, vivir→vivid.',
+      'Négatif = subjonctif partout : no hables, no coma, no hablemos, no habléis, no hablen.',
+    ],
+    pieges: [
+      'Irréguliers tú (affirmatif) : di (decir), haz (hacer), ve (ir), pon (poner), sal (salir), sé (ser), ten (tener), ven (venir).',
+      'Pronoms : à l’AFFIRMATIF ils se collent au verbe (díselo, dámelo) et on ajoute souvent un accent.',
+      'Au NÉGATIF, les pronoms passent AVANT le verbe : no se lo digas, no te levantes.',
+    ],
+    exemples: [
+      { es: '¡Dímelo!', fr: 'Dis-le-moi !' },
+      { es: 'No se lo digas.', fr: 'Ne le lui dis pas.' },
+      { es: '¡Hazlo ahora!', fr: 'Fais-le maintenant !' },
+    ],
+  },
+  questions: [
+    {
+      type: 'qcm',
+      prompt: '___ la verdad. (decir, tú affirmatif)',
+      options: ['dices', 'di', 'dice', 'digas'],
+      answer: 'di',
+      explication: 'Impératif affirmatif tú de decir = « di » (irrégulier court).',
+    },
+    {
+      type: 'fill',
+      prompt: '___ los deberes. (hacer, tú affirmatif)',
+      answer: 'haz',
+      explication: 'hacer → impératif tú « haz » (irrégulier).',
+    },
+    {
+      type: 'transform',
+      prompt: 'Mets à l’impératif négatif (tú).',
+      source: 'Habla.',
+      answer: 'no hables',
+      accept: ['no hables.'],
+      explication: 'Le négatif emprunte au subjonctif : hablar → no hables.',
+    },
+    {
+      type: 'transform',
+      prompt: 'Mets à l’impératif négatif (tú).',
+      source: 'Come.',
+      answer: 'no comas',
+      accept: ['no comas.'],
+      explication: 'comer → subjonctif → no comas.',
+    },
+    {
+      type: 'qcm',
+      prompt: 'Forme affirmative avec pronoms : decir + me + lo (tú)',
+      options: ['me lo di', 'dímelo', 'di me lo', 'me lo dices'],
+      answer: 'dímelo',
+      explication: 'À l’affirmatif, on colle les pronoms et on accentue : di + me + lo = dímelo.',
+    },
+    {
+      type: 'qcm',
+      prompt: 'Forme négative correspondante : « ___ » (decir + se + lo, tú)',
+      options: ['no díselo', 'no se lo digas', 'no lo se digas', 'no se lo dices'],
+      answer: 'no se lo digas',
+      explication: 'Au négatif, les pronoms passent avant le verbe au subjonctif : no se lo digas.',
+    },
+    {
+      type: 'fill',
+      prompt: '___ la mesa. (poner, tú affirmatif)',
+      answer: 'pon',
+      explication: 'poner → impératif tú « pon » (irrégulier).',
+    },
+    {
+      type: 'fill',
+      prompt: '___ a casa. (ir, tú affirmatif)',
+      answer: 've',
+      explication: 'ir → impératif tú « ve ». (Attention : ver fait aussi « ve » !)',
+    },
+    {
+      type: 'truefalse',
+      statement: 'À l’impératif affirmatif, les pronoms se placent avant le verbe.',
+      answer: false,
+      explication: 'Faux : à l’affirmatif ils se collent APRÈS (díselo). C’est au négatif qu’ils passent avant (no se lo digas).',
+    },
+    {
+      type: 'match',
+      instruction: 'Associe chaque verbe à son impératif affirmatif « tú » irrégulier.',
+      pairs: [
+        { a: 'decir', b: 'di' },
+        { a: 'hacer', b: 'haz' },
+        { a: 'poner', b: 'pon' },
+        { a: 'salir', b: 'sal' },
+        { a: 'tener', b: 'ten' },
+        { a: 'venir', b: 'ven' },
+        { a: 'ser', b: 'sé' },
+      ],
+      explication: 'Les 8 irréguliers : di, haz, ve (ir), pon, sal, sé, ten, ven.',
+    },
+    {
+      type: 'transform',
+      prompt: 'Mets à la forme négative (tú).',
+      source: 'Levántate.',
+      answer: 'no te levantes',
+      accept: ['no te levantes.'],
+      explication: 'Verbe pronominal : au négatif, le pronom revient devant le verbe → no te levantes.',
+    },
+    {
+      type: 'qcm',
+      prompt: '___ más despacio, por favor. (hablar, usted)',
+      options: ['habla', 'hable', 'hablas', 'hablad'],
+      answer: 'hable',
+      explication: 'usted prend la forme du subjonctif : hable.',
+    },
+    {
+      type: 'fill',
+      prompt: '___ todo. (comer, vosotros affirmatif)',
+      answer: 'comed',
+      explication: 'vosotros affirmatif = infinitif sans -r + -d : comer → comed.',
+    },
+  ],
+}
